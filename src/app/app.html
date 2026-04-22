@@ -1,0 +1,13 @@
+<div class="calculator">
+  <h2>Angular Calculator</h2>
+
+  <input type="text" [(ngModel)]="display" readonly class="display" />
+
+  <div class="buttons">
+    <button *ngFor="let btn of buttons" (click)="pressButton(btn)">
+      {{ btn }}
+    </button>
+    <button class="equal" (click)="calculate()">=</button>
+    <button class="clear" (click)="clear()">C</button>
+  </div>
+</div>
